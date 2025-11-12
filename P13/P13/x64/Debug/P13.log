@@ -1,0 +1,4 @@
+﻿  P13.cpp
+C:\Users\User\Desktop\1113\P13\P13\P13.cpp(7,6): warning C4326: 'main' 的傳回類型應該是 'int'，而非 'void'
+C:\Users\User\Desktop\1113\P13\P13\P13.cpp(16,7): warning C4101: 'i': 未參考的區域變數
+  P13.vcxproj -> C:\Users\User\Desktop\1113\P13\x64\Debug\P13.exe
